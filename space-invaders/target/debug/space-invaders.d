@@ -1,0 +1,1 @@
+/home/user/claudetest117/space-invaders/target/debug/space-invaders: /home/user/claudetest117/space-invaders/src/game.rs /home/user/claudetest117/space-invaders/src/input.rs /home/user/claudetest117/space-invaders/src/main.rs /home/user/claudetest117/space-invaders/src/render.rs

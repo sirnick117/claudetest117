@@ -1,0 +1,13 @@
+[package]
+name = "space-invaders"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "space-invaders"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+rand = "0.8"
